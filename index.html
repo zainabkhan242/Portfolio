@@ -13,6 +13,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    /* Try .jpg, then .jpeg, then .png (any case) before showing the illustration */
+    function nextImg(img) {
+      var exts = ['jpg', 'jpeg', 'png', 'JPG', 'JPEG', 'PNG'];
+      var n = (+img.dataset.n || 0) + 1;
+      if (n < exts.length) { img.dataset.n = n; img.src = img.dataset.base + '.' + exts[n]; }
+      else { img.parentElement.classList.add('is-empty'); img.remove(); }
+    }
+  </script>
 </head>
 <body>
 
@@ -380,11 +389,11 @@
     </header>
 
     <div class="grid grid--4">
-      <!-- PHOTO: add images/beyond-garden.jpg (optional, landscape, about 4:3; an illustration shows until then) -->
+      <!-- PHOTO: add images/beyond-garden.jpg (optional, landscape, about 4:3; .jpg, .jpeg or .png all work) -->
       <figure class="hobby a-sage">
         <div class="hobby__img">
           <svg class="hobby__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-8"/><path d="M12 13c0-4 3-7 7-7 0 4-3 7-7 7z"/><path d="M12 15c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5z"/><path d="M7 21h10"/></svg>
-          <img src="images/beyond-garden.jpg" alt="In the Garden" loading="lazy" onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          <img src="images/beyond-garden.jpg" data-base="images/beyond-garden" alt="In the Garden" loading="lazy" onerror="nextImg(this)">
           <span class="hobby__kind">Planting &amp; Gardening</span>
         </div>
         <figcaption>
@@ -392,11 +401,11 @@
           <p>Tending plants from seed to bloom: a quiet lesson in patience that carries over into her work.</p>
         </figcaption>
       </figure>
-      <!-- PHOTO: add images/beyond-reading.jpg (optional, landscape, about 4:3; an illustration shows until then) -->
+      <!-- PHOTO: add images/beyond-reading.jpg (optional, landscape, about 4:3; .jpg, .jpeg or .png all work) -->
       <figure class="hobby a-ocean">
         <div class="hobby__img">
           <svg class="hobby__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C5.5 4.5 9 4.5 12 6.5c3-2 6.5-2 9-1v13c-2.5-1-6-1-9 1-3-2-6.5-2-9-1z"/><path d="M12 6.5v13"/></svg>
-          <img src="images/beyond-reading.jpg" alt="Between the Pages" loading="lazy" onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          <img src="images/beyond-reading.jpg" data-base="images/beyond-reading" alt="Between the Pages" loading="lazy" onerror="nextImg(this)">
           <span class="hobby__kind">Reading</span>
         </div>
         <figcaption>
@@ -404,11 +413,11 @@
           <p>Fiction, non-fiction and the occasional technical book, read slowly and with a pencil close by.</p>
         </figcaption>
       </figure>
-      <!-- PHOTO: add images/beyond-art.jpg (optional, landscape, about 4:3; an illustration shows until then) -->
+      <!-- PHOTO: add images/beyond-art.jpg (optional, landscape, about 4:3; .jpg, .jpeg or .png all work) -->
       <figure class="hobby a-plum">
         <div class="hobby__img">
           <svg class="hobby__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-2 0-.6-.3-1-.6-1.4-.3-.4-.5-.8-.5-1.3 0-1 .8-1.8 1.8-1.8H17a4 4 0 0 0 4-4c0-4.2-4-7.5-9-7.5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7.5" r="1"/><circle cx="14.5" cy="7.5" r="1"/></svg>
-          <img src="images/beyond-art.jpg" alt="Studio Hours" loading="lazy" onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          <img src="images/beyond-art.jpg" data-base="images/beyond-art" alt="Studio Hours" loading="lazy" onerror="nextImg(this)">
           <span class="hobby__kind">Art</span>
         </div>
         <figcaption>
@@ -416,11 +425,11 @@
           <p>Sketching and painting, where composition and colour offer a different kind of problem-solving.</p>
         </figcaption>
       </figure>
-      <!-- PHOTO: add images/beyond-travel.jpg (optional, landscape, about 4:3; an illustration shows until then) -->
+      <!-- PHOTO: add images/beyond-travel.jpg (optional, landscape, about 4:3; .jpg, .jpeg or .png all work) -->
       <figure class="hobby a-cocoa">
         <div class="hobby__img">
           <svg class="hobby__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg>
-          <img src="images/beyond-travel.jpg" alt="Through the Lens" loading="lazy" onerror="this.parentElement.classList.add('is-empty'); this.remove();">
+          <img src="images/beyond-travel.jpg" data-base="images/beyond-travel" alt="Through the Lens" loading="lazy" onerror="nextImg(this)">
           <span class="hobby__kind">Travel &amp; Photography</span>
         </div>
         <figcaption>

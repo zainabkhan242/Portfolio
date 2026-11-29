@@ -18,6 +18,6 @@ assets/           résumé PDF (Zainab-Khan-Resume.pdf goes here)
 
 ## Updating
 
-- Hobby photos: upload `images/beyond-garden.jpg`, `beyond-reading.jpg`, `beyond-art.jpg`, `beyond-travel.jpg` (landscape, about 4:3).
+- Hobby photos: upload `images/beyond-garden.jpg`, `beyond-reading.jpg`, `beyond-art.jpg`, `beyond-travel.jpg` (landscape, about 4:3; .jpg, .jpeg or .png all work).
 - Résumé: upload `assets/Zainab-Khan-Resume.pdf`. The résumé buttons appear automatically once it exists.
 - Text: edit `index.html` and commit. Vercel republishes within a minute or two.
