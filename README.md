@@ -12,12 +12,12 @@ Built with plain HTML, CSS and JavaScript (no build step). Hosted on Vercel.
 index.html        page content
 styles.css        design (palette: Ivory, Sand, Plum, Sage, Ocean)
 script.js         menu, project filters, scroll effects
-images/           photos (profile.jpg goes here)
+images/           hobby photos for Beyond Work
 assets/           résumé PDF (Zainab-Khan-Resume.pdf goes here)
 ```
 
 ## Updating
 
-- Photo: upload `images/profile.jpg` (portrait, about 4:5).
+- Hobby photos: upload `images/beyond-garden.jpg`, `beyond-reading.jpg`, `beyond-art.jpg`, `beyond-writing.jpg` (landscape, about 4:3).
 - Résumé: upload `assets/Zainab-Khan-Resume.pdf`. The résumé buttons appear automatically once it exists.
 - Text: edit `index.html` and commit. Vercel republishes within a minute or two.
